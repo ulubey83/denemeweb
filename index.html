@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ProMedia Works AI – Yapay Zeka ile Film, Müzik, Görsel ve Sosyal Medya Prodüksiyonu. Teknopark İstanbul merkezli deep-tech girişimi." />
+  <title>ProMedia Works AI | Deep-Tech Yaratıcı Üretim</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">[</span>ProMedia Works AI<span class="logo-bracket">]</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menüyü aç">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services" class="nav-link">Hizmetler</a></li>
+        <li><a href="#about" class="nav-link">Hakkımızda</a></li>
+        <li><a href="#why-us" class="nav-link">Neden Biz</a></li>
+        <li><a href="#tech" class="nav-link">Teknoloji</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">İletişim</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <canvas id="particleCanvas"></canvas>
+      <div class="hero-gradient"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Teknopark İstanbul · Deep-Tech Girişimi
+      </div>
+      <h1 class="hero-title">
+        Yaratıcılığı<br />
+        <span class="gradient-text">Yapay Zeka</span><br />
+        ile Yeniden Tanımlıyoruz
+      </h1>
+      <p class="hero-subtitle">
+        Film prodüksiyonundan sosyal medyaya, müzikten görsele —<br />
+        her yaratıcı üretim sürecine yapay zekanın gücünü katıyoruz.
+      </p>
+      <div class="hero-actions">
+        <a href="#services" class="btn btn-primary">Hizmetlerimizi Keşfet</a>
+        <a href="#contact" class="btn btn-ghost">Proje Başlat</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-value">50+</span>
+          <span class="stat-label">Tamamlanan Proje</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value">9</span>
+          <span class="stat-label">AI Hizmet Alanı</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value">%100</span>
+          <span class="stat-label">AI-Native Üretim</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Aşağı Kaydır</span>
+    </div>
+  </section>
+
+  <!-- ── SERVICES ── -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// HİZMETLER</span>
+        <h2 class="section-title">Yapay Zeka Destekli<br /><span class="gradient-text">Üretim Hizmetleri</span></h2>
+        <p class="section-desc">Geleneksel yaratıcı süreçleri AI ile birleştirerek daha hızlı, daha etkili ve daha yenilikçi içerikler üretiyoruz.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card" data-index="0">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="8" width="40" height="28" rx="3" stroke="currentColor" stroke-width="2"/>
+              <path d="M16 44h16M24 36v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="24" cy="22" r="7" stroke="currentColor" stroke-width="2"/>
+              <path d="M19 22l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="service-content">
+            <span class="service-number">01</span>
+            <h3>AI Sosyal Medya Yönetimi</h3>
+            <p>Yapay zeka destekli strateji, içerik takvimi ve otomatik optimizasyon ile sosyal medya hesaplarınızı büyütüyoruz.</p>
+            <ul class="service-features">
+              <li>Otomatik içerik planlama</li>
+              <li>Performans analizi & raporlama</li>
+              <li>Hedef kitle optimizasyonu</li>
+            </ul>
+          </div>
+          <div class="service-arrow">→</div>
+        </div>
+
+        <div class="service-card" data-index="1">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 12h36v24H6z" stroke="currentColor" stroke-width="2" rx="2"/>
+              <circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="2"/>
+              <path d="M24 18v-6M24 36v-6M30 24h6M12 24h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="service-content">
+            <span class="service-number">02</span>
+            <h3>AI Film Prodüksiyonu</h3>
+            <p>Yapay zeka araçlarıyla senaryo geliştirmeden post-prodüksiyona kadar tüm film üretim sürecini yönetiyoruz.</p>
+            <ul class="service-features">
+              <li>AI destekli senaryo geliştirme</li>
+              <li>Otomatik video düzenleme</li>
+              <li>AI ses & görsel efektler</li>
+            </ul>
+          </div>
+          <div class="service-arrow">→</div>
+        </div>
+
+        <div class="service-card" data-index="2">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="6" width="36" height="36" rx="4" stroke="currentColor" stroke-width="2"/>
+              <circle cx="17" cy="19" r="4" stroke="currentColor" stroke-width="2"/>
+              <path d="M6 34l10-8 8 6 6-5 12 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="service-content">
+            <span class="service-number">03</span>
+            <h3>AI Görsel Üretimi</h3>
+            <p>Marka kimliğinize uygun, özgün ve yüksek kaliteli görselleri yapay zeka ile saniyeler içinde üretiyoruz.</p>
+            <ul class="service-features">
+              <li>Ürün & kampanya görselleri</li>
+              <li>Marka kimliği tasarımı</li>
+              <li>Konsept art & illüstrasyon</li>
+            </ul>
+          </div>
+          <div class="service-arrow">→</div>
+        </div>
+
+        <div class="service-card" data-index="3">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 6v36M16 14v20M8 20v8M32 10v28M40 16v16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="service-content">
+            <span class="service-number">04</span>
+            <h3>AI Müzik Üretimi</h3>
+            <p>Projenizin ruhuna uygun özgün müzik ve ses tasarımını yapay zeka kompozisyon araçlarıyla oluşturuyoruz.</p>
+            <ul class="service-features">
+              <li>Reklam & marka müziği</li>
+              <li>Film & dizi müziği</li>
+              <li>Podcast & içerik sesi</li>
+            </ul>
+          </div>
+          <div class="service-arrow">→</div>
+        </div>
+
+        <div class="service-card" data-index="4">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="8" width="32" height="32" rx="3" stroke="currentColor" stroke-width="2"/>
+              <path d="M16 18h16M16 24h10M16 30h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="service-content">
+            <span class="service-number">05</span>
+            <h3>Sosyal Medya Post Üretimi</h3>
+            <p>Her platform için optimize edilmiş, markanızın sesini yansıtan yüksek etkileşimli postlar üretiyoruz.</p>
+            <ul class="service-features">
+              <li>Instagram, TikTok, LinkedIn</li>
+              <li>Reels & Story formatları</li>
+              <li>Copywriting & hashtag stratejisi</li>
+            </ul>
+          </div>
+          <div class="service-arrow">→</div>
+        </div>
+
+        <div class="service-card" data-index="5">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M14 8h20l6 8v24H8V16z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M34 8v8h6" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M16 22h16M16 28h12M16 34h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="service-content">
+            <span class="service-number">06</span>
+            <h3>Senaryo & İçerik Yazarlığı</h3>
+            <p>Reklam, kısa film, podcast ve dijital içerik için AI destekli senaryo ve metin yazarlığı hizmeti sunuyoruz.</p>
+            <ul class="service-features">
+              <li>Reklam senaryoları</li>
+              <li>Kurumsal hikaye anlatımı</li>
+              <li>Çok dilli içerik üretimi</li>
+            </ul>
+          </div>
+          <div class="service-arrow">→</div>
+        </div>
+
+        <div class="service-card" data-index="6">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="14" r="6" stroke="currentColor" stroke-width="2"/>
+              <path d="M8 40c0-8.837 7.163-16 16-16s16 7.163 16 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M36 18l4 4-4 4M40 22H30" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="service-content">
+            <span class="service-number">07</span>
+            <h3>PR & Halkla İlişkiler</h3>
+            <p>Yapay zeka destekli medya analizi ve kriz yönetimi ile markanızın itibarını güçlendiriyoruz.</p>
+            <ul class="service-features">
+              <li>Medya ilişkileri yönetimi</li>
+              <li>Kriz iletişimi</li>
+              <li>Influencer & marka iş birlikleri</li>
+            </ul>
+          </div>
+          <div class="service-arrow">→</div>
+        </div>
+
+        <div class="service-card" data-index="7">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 6L6 18v12l18 12 18-12V18z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M6 18l18 12 18-12M24 30v12" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="service-content">
+            <span class="service-number">08</span>
+            <h3>Dijital Strateji Danışmanlığı</h3>
+            <p>Markanızın dijital dönüşümünü veri odaklı stratejiler ve AI araçlarıyla planlayıp hayata geçiriyoruz.</p>
+            <ul class="service-features">
+              <li>Dijital dönüşüm yol haritası</li>
+              <li>Rakip & pazar analizi</li>
+              <li>Büyüme stratejisi</li>
+            </ul>
+          </div>
+          <div class="service-arrow">→</div>
+        </div>
+
+        <div class="service-card service-card--featured" data-index="8">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="10" stroke="currentColor" stroke-width="2"/>
+              <path d="M24 6v6M24 36v6M6 24h6M36 24h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="24" cy="24" r="3" fill="currentColor"/>
+              <path d="M12 12l4 4M32 32l4 4M12 36l4-4M32 16l4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="service-content">
+            <span class="service-number">09</span>
+            <h3>Yapay Zeka Danışmanlığı</h3>
+            <p>İşletmenizin AI yolculuğunu uçtan uca yönetiyoruz: araç seçiminden entegrasyona, eğitimden ölçeklendirmeye.</p>
+            <ul class="service-features">
+              <li>AI araç seçimi & entegrasyonu</li>
+              <li>Ekip eğitimleri & workshoplar</li>
+              <li>Özel AI çözüm geliştirme</li>
+            </ul>
+          </div>
+          <div class="service-badge">Öne Çıkan</div>
+          <div class="service-arrow">→</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-card-stack">
+            <div class="about-card about-card--1">
+              <div class="card-label">Kuruluş</div>
+              <div class="card-value">2023</div>
+            </div>
+            <div class="about-card about-card--2">
+              <div class="card-label">Konum</div>
+              <div class="card-value">Teknopark İstanbul</div>
+            </div>
+            <div class="about-card about-card--3">
+              <div class="card-label">Statü</div>
+              <div class="card-value">Deep-Tech Girişimi</div>
+            </div>
+            <div class="about-orb"></div>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="section-tag">// HAKKIMIZDA</span>
+          <h2 class="section-title">Yaratıcı Endüstriyi<br /><span class="gradient-text">AI ile Dönüştürüyoruz</span></h2>
+          <p class="about-text">
+            ProMedia Works AI, Teknopark İstanbul bünyesinde faaliyet gösteren bir deep-tech girişimidir. Yapay zekanın yaratıcı süreçlerle kesiştiği bu yeni çağda, markalara ve içerik üreticilerine bir adım önde olma imkânı sunuyoruz.
+          </p>
+          <p class="about-text">
+            Film prodüksiyonundan müzik bestesine, sosyal medya yönetiminden PR'a kadar her hizmetimizi AI-native bir yaklaşımla sunuyor; geleneksel ajansların haftalarca sürdürdüğü projeleri günler içinde teslim ediyoruz.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight">
+              <div class="highlight-icon">⚡</div>
+              <div>
+                <strong>Hız</strong>
+                <span>Geleneksel ajansların 10 katı hızında üretim</span>
+              </div>
+            </div>
+            <div class="highlight">
+              <div class="highlight-icon">🎯</div>
+              <div>
+                <strong>Hassasiyet</strong>
+                <span>Veri odaklı kararlar, ölçülebilir sonuçlar</span>
+              </div>
+            </div>
+            <div class="highlight">
+              <div class="highlight-icon">🔬</div>
+              <div>
+                <strong>Ar-Ge</strong>
+                <span>Teknopark İstanbul'un AR-GE avantajlarıyla</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WHY US ── -->
+  <section class="why-us" id="why-us">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// NEDEN BİZ</span>
+        <h2 class="section-title">Rakiplerimizden<br /><span class="gradient-text">Farkımız</span></h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon">🚀</div>
+          <h3>AI-Native Yaklaşım</h3>
+          <p>Yapay zekayı sonradan eklemiyoruz — her sürecimiz başından itibaren AI ile tasarlandı.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">💡</div>
+          <h3>Tam Entegrasyon</h3>
+          <p>Fikir aşamasından yayına kadar tek çatı altında, kesintisiz bir üretim deneyimi sunuyoruz.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">📊</div>
+          <h3>Veri Odaklı Kararlar</h3>
+          <p>Her içerik kararı gerçek zamanlı veri ve performans analiziyle desteklenir.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🌍</div>
+          <h3>Global Standart</h3>
+          <p>Teknopark İstanbul'un uluslararası ekosistemiyle dünya standartlarında hizmet.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">⏱️</div>
+          <h3>Hızlı Teslimat</h3>
+          <p>AI üretim gücüyle proje sürelerini dramatik biçimde kısaltıyor, bütçenizi koruyoruz.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🔒</div>
+          <h3>Gizlilik & Güvenlik</h3>
+          <p>Tüm içerik ve verileriniz şifreli sistemlerde korunur, NDA ile güvence altına alınır.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TECH ── -->
+  <section class="tech" id="tech">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// TEKNOLOJİ</span>
+        <h2 class="section-title">Kullandığımız<br /><span class="gradient-text">AI Araçları</span></h2>
+        <p class="section-desc">En güncel ve güçlü yapay zeka platformlarını kullanarak projelerinizde en iyi sonuçları elde ediyoruz.</p>
+      </div>
+      <div class="tech-categories">
+        <div class="tech-category">
+          <h4>Görsel & Video</h4>
+          <div class="tech-tags">
+            <span class="tech-tag">Midjourney</span>
+            <span class="tech-tag">DALL·E 3</span>
+            <span class="tech-tag">Stable Diffusion</span>
+            <span class="tech-tag">Runway ML</span>
+            <span class="tech-tag">Sora</span>
+            <span class="tech-tag">Kling</span>
+          </div>
+        </div>
+        <div class="tech-category">
+          <h4>Metin & Senaryo</h4>
+          <div class="tech-tags">
+            <span class="tech-tag">Claude</span>
+            <span class="tech-tag">GPT-4o</span>
+            <span class="tech-tag">Gemini</span>
+            <span class="tech-tag">Llama 3</span>
+            <span class="tech-tag">Mistral</span>
+          </div>
+        </div>
+        <div class="tech-category">
+          <h4>Ses & Müzik</h4>
+          <div class="tech-tags">
+            <span class="tech-tag">Suno</span>
+            <span class="tech-tag">Udio</span>
+            <span class="tech-tag">ElevenLabs</span>
+            <span class="tech-tag">Mubert</span>
+            <span class="tech-tag">AudioCraft</span>
+          </div>
+        </div>
+        <div class="tech-category">
+          <h4>Analiz & Otomasyon</h4>
+          <div class="tech-tags">
+            <span class="tech-tag">Make</span>
+            <span class="tech-tag">n8n</span>
+            <span class="tech-tag">Zapier</span>
+            <span class="tech-tag">Brandwatch</span>
+            <span class="tech-tag">Sprout Social</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">// İLETİŞİM</span>
+          <h2 class="section-title">Projenizi<br /><span class="gradient-text">Hayata Geçirelim</span></h2>
+          <p class="contact-desc">AI destekli üretim süreçlerimiz hakkında bilgi almak veya proje başlatmak için bizimle iletişime geçin.</p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <strong>Adres</strong>
+                <span>Teknopark İstanbul, Pendik, İstanbul</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📧</div>
+              <div>
+                <strong>E-posta</strong>
+                <span>hello@promediaworks.ai</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">🔗</div>
+              <div>
+                <strong>Sosyal Medya</strong>
+                <div class="social-links">
+                  <a href="#" class="social-link">LinkedIn</a>
+                  <a href="#" class="social-link">Instagram</a>
+                  <a href="#" class="social-link">X (Twitter)</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">Ad</label>
+                <input type="text" id="firstName" name="firstName" placeholder="Adınız" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Soyad</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Soyadınız" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="company">Şirket</label>
+              <input type="text" id="company" name="company" placeholder="Şirket adı (opsiyonel)" />
+            </div>
+            <div class="form-group">
+              <label for="email">E-posta</label>
+              <input type="email" id="email" name="email" placeholder="ornek@sirket.com" required />
+            </div>
+            <div class="form-group">
+              <label for="service">İlgilendiğiniz Hizmet</label>
+              <select id="service" name="service">
+                <option value="">Seçiniz...</option>
+                <option>AI Sosyal Medya Yönetimi</option>
+                <option>AI Film Prodüksiyonu</option>
+                <option>AI Görsel Üretimi</option>
+                <option>AI Müzik Üretimi</option>
+                <option>Sosyal Medya Post Üretimi</option>
+                <option>Senaryo & İçerik Yazarlığı</option>
+                <option>PR & Halkla İlişkiler</option>
+                <option>Dijital Strateji Danışmanlığı</option>
+                <option>Yapay Zeka Danışmanlığı</option>
+                <option>Birden Fazla Hizmet</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Mesaj</label>
+              <textarea id="message" name="message" rows="4" placeholder="Projeniz hakkında kısaca bilgi verin..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Mesaj Gönder</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+              </svg>
+            </button>
+            <p class="form-note">Genellikle 24 saat içinde geri dönüş yapıyoruz.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <span class="logo-bracket">[</span>ProMedia Works AI<span class="logo-bracket">]</span>
+          </div>
+          <p>Yapay Zeka ile Yaratıcı Üretimin Geleceği</p>
+        </div>
+        <div class="footer-links-grid">
+          <div class="footer-col">
+            <h5>Hizmetler</h5>
+            <ul>
+              <li><a href="#services">AI Sosyal Medya</a></li>
+              <li><a href="#services">AI Film Prodüksiyon</a></li>
+              <li><a href="#services">Görsel Üretimi</a></li>
+              <li><a href="#services">Müzik Üretimi</a></li>
+              <li><a href="#services">AI Danışmanlık</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Şirket</h5>
+            <ul>
+              <li><a href="#about">Hakkımızda</a></li>
+              <li><a href="#tech">Teknoloji</a></li>
+              <li><a href="#why-us">Neden Biz</a></li>
+              <li><a href="#contact">İletişim</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 ProMedia Works AI. Tüm hakları saklıdır.</p>
+        <p>Teknopark İstanbul · İstanbul, Türkiye</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
